@@ -74,16 +74,16 @@
   <circle cx="240" cy="320" r="162" fill="none" stroke="#4ade80" stroke-width="16" opacity="0.85" filter="url(#glow)"/>
   <!-- Inner ring -->
   <circle cx="240" cy="320" r="142" fill="none" stroke="#4ade80" stroke-width="1.5" opacity="0.2"/>
-  <!-- >_ inside -->
+  <!-- ~/ brand mark inside -->
   <text
-    x="240" y="382"
+    x="240" y="378"
     font-family="'Courier New', Courier, monospace"
-    font-size="136"
+    font-size="134"
     font-weight="700"
     fill="#4ade80"
     text-anchor="middle"
-    letter-spacing="-4"
-    filter="url(#glow)">&#x3e;_</text>
+    letter-spacing="-6"
+    filter="url(#glow)">~/</text>
 
   <!-- Vertical divider -->
   <line x1="468" y1="120" x2="468" y2="520" stroke="#4ade80" stroke-width="1" opacity="0.2"/>
